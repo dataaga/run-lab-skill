@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "operation": "evaluate_and_plan",
+  "decision_date": "2026-01-05",
+  "athlete": {
+    "profile": {
+      "available_run_days": ["TUE", "THU", "SAT", "SUN"],
+      "long_run_day": "SUN",
+      "gym_frequency": 2,
+      "available_gym_days": ["MON", "WED", "FRI"],
+      "strength_level": "intermediate",
+      "equipment_access": ["bodyweight", "dumbbells"]
+    },
+    "evidence_window": {
+      "start_date": "2025-11-11",
+      "end_date": "2026-01-05",
+      "complete": true
+    },
+    "activities": [
+      {"id": "run-1", "date": "2025-12-08", "type": "run", "distance_km": 8, "duration_seconds": 2880, "tss": 52},
+      {"id": "run-2", "date": "2025-12-15", "type": "run", "distance_km": 10, "duration_seconds": 3540, "tss": 65},
+      {"id": "run-3", "date": "2025-12-22", "type": "run", "distance_km": 14, "duration_seconds": 5160, "tss": 82},
+      {"id": "run-4", "date": "2025-12-29", "type": "run", "distance_km": 12, "duration_seconds": 4320, "tss": 71}
+    ],
+    "performance": {
+      "date": "2025-12-15",
+      "distance_m": 10000,
+      "time_seconds": 3000
+    },
+    "current_metrics": {
+      "ctl": 38,
+      "atl": 35,
+      "source": "supplied_fixture"
+    }
+  },
+  "planning_request": {
+    "event_options": [
+      {"event_name": "Jakarta Half", "race_date": "2026-05-24", "race_type": "half"},
+      {"event_name": "Fast 10K", "race_date": "2026-02-01", "race_type": "10k", "target_time_seconds": 2700}
+    ]
+  }
+}

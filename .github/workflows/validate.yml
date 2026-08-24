@@ -16,3 +16,6 @@ jobs:
         with:
           python-version: "3.12"
       - run: python scripts/validate_skill.py
+      - run: python -m unittest discover -s tests -p "test_*.py" -v
+      - run: python scripts/run_engine.py --input tests/fixtures/runtime-proof-input.json
+      - run: python scripts/run_engine.py --input tests/fixtures/complete-evaluation-input.json

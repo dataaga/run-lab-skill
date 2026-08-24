@@ -1,4 +1,4 @@
 interface:
   display_name: "RunLab"
-  short_description: "Operate RunLab with fresh athlete data"
-  default_prompt: "Use $run-lab to evaluate my current training and create the appropriate next plan."
+  short_description: "Deterministic run and strength planning"
+  default_prompt: "Use $run-lab to evaluate my supplied training data, recommend a realistic goal, and generate my next integrated block."
